@@ -160,14 +160,13 @@ Mirror-Analyzer/
 
 ## 👥 Team — Neural Nexus
 
-Built for **HackArena 2.0** — Semifinalist 🏆
+
 
 ---
 
 ## ⚠️ Disclaimer
 
 Mirror Analyzer is a **screening tool only** — not a medical device.
-All results should be interpreted by a qualified healthcare professional.
 No health data is transmitted or stored. 100% offline operation.
 
 ---
